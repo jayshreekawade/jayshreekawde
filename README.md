@@ -11,8 +11,7 @@
 🎓 Information Technology Engineering 
 💻 Aspiring Java Full Stack Developer  
 🌱 Strong in Core Java, OOP, REST APIs & Database Management  
-📊 Data Science & Power BI Enthusiast  
-🔐 Certified in Cybersecurity Fundamentals  
+📊 Data Science & Power BI Enthusiast    
 📫 Email: jayshrikawde20@gmail.com  
  
 
